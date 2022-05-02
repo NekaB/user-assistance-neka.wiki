@@ -1,8 +1,8 @@
-#Table of Contents
+# Title
+## Table of Contents
 1. [My Title Page](#Title)
 2. [My Subtitle](#Subtitle)
 
-# Title
 ## Subtitle 
 Basic Documentation
 
