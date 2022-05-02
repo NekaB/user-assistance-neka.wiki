@@ -5,11 +5,11 @@
 ## Table of Contents
 1. [The Logo](#Fashion-Brand)
 2. [The Labels](#Labels)
-3. [What is Moschino](#What-is-Moschino?)
-3. [The Collection](#Fashion-Show-Spring/Summer-2019)
+3. [The History](#Moschino)
+3. [The Collection](#Fashion-Show)
 
 
-## What is Moschino?
+## Moschino
   
 The brand was originally created in 1983 by the late Franco Moschino (1950–1994) and owned by Moonshadow, the designer’s Milan-based holding company. Moschino and his fashion label became famous for his innovative, colorful – sometimes eccentric – designs, for his love of fairies, for his criticisms of the fashion industry and for his social awareness campaigns in the early 1990s. By 1994, Moschino said he wanted to develop an “ecological” line that would bear the tag “Nature Friendly Garment,” as a minicollection within the couture collection.
 
@@ -23,7 +23,7 @@ In 2021, Aeffe Italia gained full control of Moschino from SINV through the acqu
 ---|---|---|
 
 
-## Fashion Show Spring/Summer 2019
+## Fashion Show
 `<div align="left">
       <a href="https://www.youtube.com/watch?v=vTOTKp1QA04">
          <img src="https://img.youtube.com/vi/vTOTKp1QA04/0.jpg" style="width:100%;">
