@@ -3,7 +3,7 @@
 ![Moschino](https://github.com/NekaB/user-assistance-neka/blob/main/moschino.jpg)
 
 ## Table of Contents
-1. [The Logo](#Title)
+1. [The Logo](#Fashion-Brand)
 2. [The Labels](#Labels)
 3. [The History](#What-is-Moschino-?)
 3. [The Collection](#Fashion-Show-Spring/Summer-2019)
