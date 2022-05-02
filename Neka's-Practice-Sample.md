@@ -4,10 +4,9 @@
 
 ## Table of Contents
 1. [The Logo](#Fashion-Brand)
-2. [The Labels](#Labels)
-3. [The History](#Moschino)
+2. [The History](#Moschino)
+3. [The Labels](#Labels) 
 3. [The Collection 2019](#Fashion-Show)
-
 
 ## Moschino
   
@@ -21,7 +20,6 @@ In 2021, Aeffe Italia gained full control of Moschino from SINV through the acqu
 
 | Moschino | Boutique Moschino Cheap and Chic | Love Moschino
 ---|---|---|
-
 
 ## Fashion Show
 `<div align="left">
