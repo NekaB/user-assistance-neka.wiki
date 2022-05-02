@@ -6,7 +6,7 @@
 1. [The Logo](#Fashion-Brand)
 2. [The Labels](#Labels)
 3. [The History](#Moschino)
-3. [The Collection](#Fashion-Show)
+3. [The Collection](#Fashion-Show-S/S 2019)
 
 
 ## Moschino
