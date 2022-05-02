@@ -11,6 +11,10 @@ Basic Documentation
 
 ![Fashion Img](https://github.com/NekaB/user-assistance-neka/blob/main/voguesmll.jpeg.jpeg)
 
-[Moschino 2019](https://github.com/NekaB/user-assistance-neka/blob/main/fashion-show)
+`<div align="left">
+      <a href="https://www.youtube.com/watch?v=vTOTKp1QA04">
+         <img src="https://img.youtube.com/vi/vTOTKp1QA04/0.jpg" style="width:100%;">
+      </a>
+</div>`
 
 [Contact Me](mailto:nkbrown57@gmail.com)
