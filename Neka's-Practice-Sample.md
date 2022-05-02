@@ -1,4 +1,7 @@
-# Title
+# Fashion Brand 
+
+![Moschino](https://github.com/NekaB/user-assistance-neka/blob/main/moschino.jpg)
+
 ## Table of Contents
 1. [My Title Page](#Title)
 2. [My Subtitle](#Subtitle)
@@ -9,7 +12,7 @@ Basic Documentation
 | column 1 | column 2 | column 3
 ---|---|---|
 
-![Fashion Img](https://github.com/NekaB/user-assistance-neka/blob/main/voguesmll.jpeg.jpeg)
+
 
 `<div align="left">
       <a href="https://www.youtube.com/watch?v=vTOTKp1QA04">
