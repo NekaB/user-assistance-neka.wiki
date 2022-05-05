@@ -1,4 +1,4 @@
-# A Grandmother's Guide to: Phone Calculator App
+# A Grandmother's Guide to the Phone Calculator App
 ## Table of Contents
 
 
