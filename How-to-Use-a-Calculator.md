@@ -29,4 +29,4 @@ To calculate the cost of lunch, perform the following steps:
 7. Press the Equals button (=)
 8. The screen will show the answer 3
 
-![Stylish Grandmother](https://github.com/NekaB/user-assistance-neka/blob/main/stylishgrandma.jpg)
+![Stylish Grandmas](https://github.com/NekaB/user-assistance-neka/blob/main/stylishgrandma.jpg)
