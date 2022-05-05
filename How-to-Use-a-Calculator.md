@@ -1,4 +1,4 @@
-# The Stylish Grandmother's Guide to Using a Calculator
+# A Grandmother's Guide to: Phone Calculator App
 ## Table of Contents
 
 
@@ -14,7 +14,7 @@ Calculator App is a basic feature on your phone that looks like this:
 
 Its purpose is to add, subtract, multiply, and divide numbers.
  
-It also has memory keys: Backspace button ([BKSP](https://youtu.be/BZ3JJFRALoQ)) and Clear ([CLR,CE](https://superuser.com/questions/449637/whats-the-difference-between-c-and-ce-functions-on-windows-calculator)) to erase numbers.
+It also has memory buttons: Backspace ([BKSP](https://youtu.be/BZ3JJFRALoQ)) and Clear ([CLR,CE](https://superuser.com/questions/449637/whats-the-difference-between-c-and-ce-functions-on-windows-calculator)) to erase numbers.
 
 ## How to Use
 
