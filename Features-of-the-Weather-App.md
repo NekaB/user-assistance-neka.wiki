@@ -1,15 +1,15 @@
 # The Weather App
 
 ## Table of Contents 
-* [Summary](Summary)
-* [Overview](Detailed-Overview)
-* [How to Use](How-to-Use-the-Weather-App)
-* [Feature 1](Example-1)
-* [Prerequisite](Prerequisites)
-* [Step by Step Guide](Steps)
-* [Features 2 & 3](Example-2)
-* [Reference](Reference)
-* [Contact Me](Contact Me)
+* [Summary](#Summary)
+* [Overview](#Detailed-Overview)
+* [How to Use](#How-to-Use-the-Weather-App)
+* [Feature 1](#Example-1)
+* [Prerequisite](#Prerequisites)
+* [Step by Step Guide](#Steps)
+* [Features 2 & 3](#Example-2)
+* [Reference](#Reference)
+* [Contact Me](#Contact Me)
 
 ### Summary
 
