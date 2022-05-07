@@ -12,10 +12,11 @@
 
 ### Summary
 
-This is an introductory guide to using the Weather App on your Smartphone.
+This is an introductory guide to using the Weather App on a Smartphone.
 
 ### Detailed Overview
-The Weather Apps allows you to check weather conditions for any given day (up to 10 days in advance). To fully understand how to use this App; you must understand the various features available on it:
+The Weather Apps allows you to check weather conditions for any given day (up to 10 days in advance). 
+To fully understand how to use this App; you must understand the various features available on it:
 
 * Today
 * Tomorrow
@@ -25,7 +26,7 @@ The Weather Apps allows you to check weather conditions for any given day (up to
 
 ### Prerequisites
 
-The Weather app usually comes pre-installed on smartphones, in case it is not; please download it from the app store accessible on the phone. 
+The Weather app usually comes preinstalled on smartphones, in case it is not; please download it from the app store. 
 
 ## Example 1
 
@@ -36,20 +37,25 @@ The Weather app usually comes pre-installed on smartphones, in case it is not; p
 
 ![Today](https://github.com/NekaB/user-assistance-neka/blob/main/Screenshot_20220506-195529-1111.png)
 
-4. The first screen is the 'Today' screen, and shows the current weather forecast. Below are the times, and above it are symbols indicating the likelihood a certain forecast. For example
-5. For more information, such as hazardous weather alerts, current weather details, Precipitation, wind speed, sunrise/sunset time; scroll down to access that info
+4. The first screen is the 'Today' screen, and shows the current weather forecast. Below are the times, and above it are symbols indicating the likelihood of certain forecast (i.e 90% chance of rain, etc.).
+5. For more information, such as hazard weather alerts, current weather details, precipitation, wind speed, and sunrise/sunset time; scroll down to access.
 
 ## Example 2
 
-In order to view the 'Tomorrow'and '10 day' forecast, swipe on the screen to the left <--. Below are examples of how the screen will look:
+In order to view the 'Tomorrow' and '10 day' forecast, swipe on the screen to the left.
 
-Note: The screen being view is indicated above the weather, and underlined accordingly. 
+Below are examples of how the screen will look:
+
+![tommorrow/10day](https://github.com/NekaB/user-assistance-neka/blob/main/10daytomorrow.jpg)
 
 Following each step will allow more insight regarding weather related changes for better event, and day to day planning
 
 ## Reference
 
 This video will offer a better understanding of the Weather app.
+
+
+
 This is also a thorough documentation that is helpful in applying setting, and offer more detail 
 
 ### Summary
