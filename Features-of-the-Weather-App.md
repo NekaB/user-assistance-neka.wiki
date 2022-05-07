@@ -3,8 +3,8 @@
 ## Table of Contents 
 * [Summary](Summary)
 * [Overview](Detailed-Overview)
-* [Feature 1](Example-1)
 * [How to Use](How-to-Use-the-Weather-App)
+* [Feature 1](Example-1)
 * [Weather Forecast](Today)
 * [Prerequisite](Prerequisites)
 * [Step by Step Guide](Steps)
