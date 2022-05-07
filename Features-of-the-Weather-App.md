@@ -1,5 +1,7 @@
 # The Weather App
 
+
+
 ## Table of Contents 
 * [Summary](Summary)
 * [Overview](Detailed-Overview)
