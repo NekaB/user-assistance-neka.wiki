@@ -52,7 +52,7 @@ Following each step will allow more insight regarding weather related changes fo
 
 ## Reference
 
-This video will offer a better understanding of the Weather app.
+This video serves as a visual support for the steps above:
 
 `<div align="left">
       <a href="https://www.youtube.com/watch?v=TbgEIPcqoU8">
@@ -61,8 +61,9 @@ This video will offer a better understanding of the Weather app.
 </div>`
 
 
-The links below will show documentation on the Weather App for Specific Smartphones:
-Colm
+The links below will show documentation for the Weather App on Specific Smartphones:
+| [iphone](https://en.wikipedia.org/wiki/Weather_(Apple)) | [Android](https://www.news18.com/news/tech/how-to-add-google-weather-app-to-your-android-phones-home-screen-4826786.html) | 
+|---|---
 
 ### Summary
 
