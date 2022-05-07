@@ -1,6 +1,6 @@
 # The Weather App
 
-
+![FashionUmbrella](https://github.com/NekaB/user-assistance-neka/blob/main/fashionumbrella.jpeg)
 
 ## Table of Contents 
 * [Summary](Summary)
