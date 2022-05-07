@@ -25,12 +25,13 @@ Do the following steps:
 1. Unlock the phone by entering your password or number code
 2. Find then press the small picture with the word 'calculator' beneath it
 3. The **NUMBER PAD** will appear
-4. Using the number pad, enter cost of your coffee. It is $1 so press 1
+4. Using the number pad, enter the cost of your coffee. It's $1 so press 1
 5. Press the Addition button (+)
-6. Enter the cost of your sandwich. It is $2 so press 2
+6. Enter the cost of your sandwich. It's $2 so press 2
 7. Press the Equals button (=)
-8. The screen will show the answer. 3
-9. Press 'CLR' to enter new math problem.
+8. The screen will show the answer is 3 
+9. Your lunch costs $3 dollars
+10. Press 'CLR' to enter new math problem, and start over.
 
 ![Stylish Grandmas](https://github.com/NekaB/user-assistance-neka/blob/main/stylishgrandma.jpg)
 
