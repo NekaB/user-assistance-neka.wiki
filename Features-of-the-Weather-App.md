@@ -9,7 +9,7 @@
 * [Step by Step Guide](#Steps)
 * [Features 2 & 3](#Example-2)
 * [Reference](#Reference)
-* [Contact Me](#Contact Me)
+* [Contact Me](#Contact-Me)
 
 ### Summary
 
