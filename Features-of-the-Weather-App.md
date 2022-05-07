@@ -46,7 +46,7 @@ The Weather App comes preinstalled on smartphones, if not; please download it fr
 
 In order to view the 'Tomorrow' and '10 day' forecast; swipe left on the screen.
 
-Below are examples of how the screen should look:
+Below are examples of how the screens should look:
 
 ![tommorrow/10day](https://github.com/NekaB/user-assistance-neka/blob/main/10daytomorrow.jpg)
 
