@@ -26,7 +26,6 @@ The Weather Apps allows you to check weather conditions for any given day (up to
 
 Each feature mentioned will show the weather forecast, and provide detailed information on it. 
 
-### Summary
 Scrolling to the 'Today' section will show the user what the weather is for the present day. 
 
 Below is an example of how the weather app looks on that screen:
