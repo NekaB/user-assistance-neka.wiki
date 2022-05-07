@@ -19,7 +19,8 @@ It also has memory buttons: Backspace ([BKSP](https://youtu.be/BZ3JJFRALoQ)) and
 
 ## How to Use
 
-You had a lovely lunch, now let's calculate its cost. Do the following steps:
+You've had a lovely lunch; now let's calculate the cost. 
+Do the following steps:
 
 1. Unlock the phone by entering your password or number code
 2. Find then press the small picture with the word 'calculator' beneath it
