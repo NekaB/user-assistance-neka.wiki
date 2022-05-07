@@ -9,7 +9,7 @@
 * [Step by Step Guide](Steps)
 * [Features 2 & 3](Example-2)
 * [Reference](Reference)
-* [End](End)
+* [Contact Me](Contact Me)
 
 ### Summary
 
@@ -69,7 +69,7 @@ The links below will show documentation for the Weather App on Specific Smartpho
 | [iphone](https://en.wikipedia.org/wiki/Weather_(Apple)) | [Android](https://www.news18.com/news/tech/how-to-add-google-weather-app-to-your-android-phones-home-screen-4826786.html) | 
 |---|---
 
-# End
+# Contact Me
 
 ![FashionUmbrella](https://github.com/NekaB/user-assistance-neka/blob/main/fashionumbrella.jpeg)
 
