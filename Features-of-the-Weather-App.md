@@ -24,7 +24,7 @@ Here are the App features:
 * Tomorrow
 * 10 Days
 
-## How to Use the Weather App
+# How to Use the Weather App
 
 ### Prerequisites
 
