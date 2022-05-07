@@ -9,14 +9,16 @@
 * [Step by Step Guide](Steps)
 * [Features 2 & 3](Example-2)
 * [Reference](Reference)
+* [End](End)
 
 ### Summary
 
 This is an introductory guide to using the Weather App on a Smartphone.
 
 ### Detailed Overview
-The Weather Apps allows you to check weather conditions for any given day (up to 10 days in advance). 
-To fully understand how to use this App; you must understand the various features available on it:
+The Weather App shows weather conditions for any given day (up to 10 days in advance).
+ 
+Here are the App features:
 
 * Today
 * Tomorrow
@@ -26,29 +28,31 @@ To fully understand how to use this App; you must understand the various feature
 
 ### Prerequisites
 
-The Weather app usually comes preinstalled on smartphones, in case it is not; please download it from the app store. 
+The Weather App comes preinstalled on smartphones, if not; please download it from the App store. 
 
 ## Example 1
 
 ### Steps:
-1. Locate the Weather App on the phone
+1. Locate the Weather App on the Smartphone
 2. Tap to open it
 3. The screen should look like this:
 
 ![Today](https://github.com/NekaB/user-assistance-neka/blob/main/Screenshot_20220506-195529-1111.png)
 
-4. The first screen is the 'Today' screen, and shows the current weather forecast. Below are the times, and above it are symbols indicating the likelihood of certain forecast (i.e 90% chance of rain, etc.).
-5. For more information, such as hazard weather alerts, current weather details, precipitation, wind speed, and sunrise/sunset time; scroll down to access.
+4. The first screen is the 'Today' screen, and shows the current weather forecast. 
+5. For more information, such as hazard weather alerts, current weather details, precipitation, wind speeds, and sunrise/sunset times; scroll down to access.
 
 ## Example 2
 
-In order to view the 'Tomorrow' and '10 day' forecast, swipe on the screen to the left.
+In order to view the 'Tomorrow' and '10 day' forecast; swipe left on the screen.
 
-Below are examples of how the screen will look:
+Below are examples of how the screen should look:
 
 ![tommorrow/10day](https://github.com/NekaB/user-assistance-neka/blob/main/10daytomorrow.jpg)
 
-Following each step will allow more insight regarding weather related changes for better event, and day to day planning
+### Results
+
+Following each step gives more insight on weather changes for better event, and day to day planning.
 
 ## Reference
 
@@ -65,10 +69,6 @@ The links below will show documentation for the Weather App on Specific Smartpho
 | [iphone](https://en.wikipedia.org/wiki/Weather_(Apple)) | [Android](https://www.news18.com/news/tech/how-to-add-google-weather-app-to-your-android-phones-home-screen-4826786.html) | 
 |---|---
 
-### Summary
+### End
 
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-
-### <Freestyle Heading>
-
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+Feedback is always Welcomed :) Please feel free to contact me :)
