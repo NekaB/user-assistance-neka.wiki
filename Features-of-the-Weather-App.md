@@ -1,7 +1,5 @@
 # The Weather App
 
-![FashionUmbrella](https://github.com/NekaB/user-assistance-neka/blob/main/fashionumbrella.jpeg)
-
 ## Table of Contents 
 * [Summary](Summary)
 * [Overview](Detailed-Overview)
@@ -72,5 +70,7 @@ The links below will show documentation for the Weather App on Specific Smartpho
 |---|---
 
 ### End
+
+![FashionUmbrella](https://github.com/NekaB/user-assistance-neka/blob/main/fashionumbrella.jpeg)
 
 Feedback is always Welcomed :) Please feel free to [Contact Me](mailto:nkbrown57@gmail.com)
