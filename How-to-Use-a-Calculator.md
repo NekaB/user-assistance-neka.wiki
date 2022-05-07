@@ -34,4 +34,4 @@ You had a lovely lunch, now let's calculate its cost. Do the following steps:
 ![Stylish Grandmas](https://github.com/NekaB/user-assistance-neka/blob/main/stylishgrandma.jpg)
 
 # Contact Me
-Still a bit tricky to follow? Feel free to [Contact Me](mailto:nkbrown57@gmail.com). <---tap the link
+Still a bit tricky to follow? Feel free to [Contact Me](mailto:nkbrown57@gmail.com). <---click or tap this link.
