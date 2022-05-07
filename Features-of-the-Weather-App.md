@@ -54,9 +54,15 @@ Following each step will allow more insight regarding weather related changes fo
 
 This video will offer a better understanding of the Weather app.
 
+`<div align="left">
+      <a href="https://www.youtube.com/watch?v=TbgEIPcqoU8">
+         <img src="https://img.youtube.com/vi/TbgEIPcqoU8/0.jpg" style="width:100%;">
+      </a>
+</div>`
 
 
-This is also a thorough documentation that is helpful in applying setting, and offer more detail 
+The links below will show documentation on the Weather App for Specific Smartphones:
+Colm
 
 ### Summary
 
