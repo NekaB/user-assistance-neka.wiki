@@ -5,10 +5,8 @@
 * [Overview](Detailed-Overview)
 * [How to Use](How-to-Use-the-Weather-App)
 * [Feature 1](Example-1)
-* [Weather Forecast](Today)
 * [Prerequisite](Prerequisites)
 * [Step by Step Guide](Steps)
-* [Results](Results)
 * [Features 2 & 3](Example-2)
 * [Reference](Reference)
 
@@ -23,13 +21,10 @@ The Weather Apps allows you to check weather conditions for any given day (up to
 * Tomorrow
 * 10 Days
 
+## How to Use the Weather App
 ### Example 1
 
 Each feature mentioned will show the weather forecast, and provide detailed information on it. 
-
-### How to Use the Weather App
-
-## Today
 
 ### Summary
 Scrolling to the 'Today' section will show the user what the weather is for the present day. Below is an example of how the weather app looks on that scree:
@@ -46,15 +41,13 @@ The Weather app usually comes pre-installed on smartphones, in case it is not; p
 4. The first screen is the 'Today' screen, and shows the current weather forecast. Below are the times, and above it are symbols indicating the likelihood a certain forecast. For example
 5. For more information, such as hazardous weather alerts, current weather details, Precipitation, wind speed, sunrise/sunset time; scroll down to access that info
 
-### Result
-
-Following each step will allow more insight regarding weather related changes for better event, and day to day planning
-
 ### Example 2
 
 In order to view the 'Tomorrow'and '10 day' forecast, swipe on the screen to the left <--. Below are examples of how the screen will look:
 
 Note: The screen being view is indicated above the weather, and underlined accordingly. 
+
+Following each step will allow more insight regarding weather related changes for better event, and day to day planning
 
 ## Reference
 
