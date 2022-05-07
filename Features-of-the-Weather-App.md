@@ -40,7 +40,7 @@ The Weather App comes preinstalled on smartphones, if not; please download it fr
 ![Today](https://github.com/NekaB/user-assistance-neka/blob/main/Screenshot_20220506-195529-1111.png)
 
 4. The first screen is the 'Today' screen, and shows the current weather forecast. 
-5. For more information, such as hazard weather alerts, current weather details, precipitation, wind speeds, and sunrise/sunset times; scroll down to access.
+5. For more information, such as hazard weather alerts, current weather details, precipitation, wind speeds, and sunrise/sunset times; swipe up on the screen to access.
 
 ## Example 2
 
