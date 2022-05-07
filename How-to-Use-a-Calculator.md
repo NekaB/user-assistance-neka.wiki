@@ -4,6 +4,7 @@
 
 * [Calculator App Purpose](#Purpose) 
 * [How to Use the App](#How-to-use)
+* [Need More Help?](#Contact-Me)
 
 ## Purpose
 
@@ -27,6 +28,10 @@ To calculate the cost of lunch, perform the following steps:
 5. Press the Addition button (+)
 6. Enter the cost of the sandwich. It is $2 so press 2
 7. Press the Equals button (=)
-8. The screen will show the answer 3
+8. The screen will show the answer. 3
+9. Press 'BKSP' to enter new math problem
 
 ![Stylish Grandmas](https://github.com/NekaB/user-assistance-neka/blob/main/stylishgrandma.jpg)
+
+# Contact Me
+Need More Help? Feel free to [Contact Me](mailto:nkbrown57@gmail.com).
