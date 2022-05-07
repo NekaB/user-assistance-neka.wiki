@@ -31,7 +31,7 @@ Do the following steps:
 7. Press the Equals button (=)
 8. The screen will show the answer is 3 
 9. Your lunch costs $3 dollars
-10. Press 'CLR' to enter new math problem, and start over.
+10. Press 'CLR' to start over, and enter a new math problem
 
 ![Stylish Grandmas](https://github.com/NekaB/user-assistance-neka/blob/main/stylishgrandma.jpg)
 
