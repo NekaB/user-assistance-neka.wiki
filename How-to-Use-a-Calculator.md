@@ -22,7 +22,7 @@ It also has memory buttons: Backspace ([BKSP](https://youtu.be/BZ3JJFRALoQ)) and
 You've had a lovely lunch; now let's calculate the cost. 
 Do the following steps:
 
-1. Unlock the phone by entering your password or number code
+1. Unlock your phone by entering the password or number code
 2. Find then press the small picture with the word 'calculator' beneath it
 3. The **NUMBER PAD** will appear
 4. Using the number pad, enter the cost of your coffee. It's $1 so press 1
