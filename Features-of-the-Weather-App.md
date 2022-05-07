@@ -1,20 +1,33 @@
+# The Weather App
+
+## Table of Contents 
+* [Summary](Summary)
+* [Overview](Detailed-Overview)
+* [Feature 1](Example-1)
+* [How to Use](How-to-Use-the-Weather-App)
+* [Weather Forecast](Today)
+* [Prerequisite](Prerequisites)
+* [Step by Step Guide](Steps)
+* [Results](Results)
+* [Features 2 & 3](Example-2)
+* [Reference](Reference)
+
 ### Summary
 
-This is an introductory guide to using the Weather App on your smartphone.
+This is an introductory guide to using the Weather App on your Smartphone.
 
 ### Detailed Overview
-The Weather Apps allows you to check the weather up to a certain amount of days given. To fully understand how to use this App; you must understand the various features available on it:
+The Weather Apps allows you to check weather conditions for any given day (up to 10 days in advance). To fully understand how to use this App; you must understand the various features available on it:
 
 * Today
 * Tomorrow
 * 10 Days
 
-### Example
+### Example 1
 
 Each feature mentioned will show the weather forecast, and provide detailed information on it. 
 
-
-Task topic:
+### How to Use the Weather App
 
 ## Today
 
@@ -37,7 +50,7 @@ The Weather app usually comes pre-installed on smartphones, in case it is not; p
 
 Following each step will allow more insight regarding weather related changes for better event, and day to day planning
 
-### Example
+### Example 2
 
 In order to view the 'Tomorrow'and '10 day' forecast, swipe on the screen to the left <--. Below are examples of how the screen will look:
 
