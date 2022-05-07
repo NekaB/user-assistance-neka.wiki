@@ -71,4 +71,4 @@ The links below will show documentation for the Weather App on Specific Smartpho
 
 ### End
 
-Feedback is always Welcomed :) Please feel free to contact me :)
+Feedback is always Welcomed :) Please feel free to [Contact Me](mailto:nkbrown57@gmail.com)
